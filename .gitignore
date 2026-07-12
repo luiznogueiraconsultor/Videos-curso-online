@@ -1,0 +1,20 @@
+# video-use skill (Python)
+.claude/skills/video-use/.venv/
+.claude/skills/video-use/.env
+.claude/skills/video-use/video_use.egg-info/
+.claude/skills/video-use/__pycache__/
+**/__pycache__/
+*.pyc
+
+# node / hyperframes
+node_modules/
+.npm/
+
+# raw footage + editing outputs (large media, not versioned)
+/footage/*
+!/footage/.gitkeep
+!/footage/README.md
+
+# editors / OS
+.DS_Store
+*.log
